@@ -1,0 +1,19 @@
+[Vec2]
+    x=12.5
+    y=67e5
+
+[Vec2]
+    x=-12312312.5
+    y=67.67676
+
+[Entity]
+    name=Fella
+    id=12
+
+[Entity]
+    name=Pyro
+    id=69
+    is_alive=true
+
+
+    
