@@ -24,8 +24,6 @@ target_sources(reflection
         FILE_SET CXX_MODULES
         FILES
             reflection.cppm
-            tree.cppm
-            arena.cppm
             parser.cppm
 )
 
