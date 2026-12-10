@@ -25,6 +25,7 @@ target_sources(reflection
         FILES
             reflection.cppm
             parser.cppm
+            tags.cppm
 )
 
 set_property(TARGET reflection PROPERTY CXX_MODULE_STD ON)
